@@ -34,6 +34,7 @@ analisis/                 label_dataset.py, statistik_laporan.py, analisis_A.py,
 label/label.sh            pencatat kejadian (start/stop) ke data/label_log.csv
 uas/                      dataset siap pakai untuk UAS (lihat uas/README_UAS.md)
 bukti/                    foto instalasi, screenshot channel, bukti kejadian
+kalibrasi/                foto bacaan alat acuan saat kalibrasi (nama berkas = jam)
 laporan/                  laporan (DOCX) dan gambar laporan
 PEDOMAN_LABEL.md          definisi kelas, aturan overlap, sumber label
 ```
@@ -53,7 +54,7 @@ python3 analisis/statistik_laporan.py          # angka laporan -> analisis/hasil
 python3 analisis/analisis_A.py --data data/dataset_berlabel.csv   # 4 grafik + ringkasan
 python3 analisis/buat_dataset_uas.py           # uas/dataset_uas.csv
 python3 analisis/grafik_laporan.py             # laporan/A_timeseries.png (Gambar C.2)
-python3 analisis/kalibrasi.py --feeds data/feeds_<tanggal>.csv   # opsional, butuh data/kalibrasi_manual.csv
+python3 analisis/kalibrasi.py --feeds data/feeds_20261201_kalibrasi.csv   # kalibrasi (Tabel A.4), foto di kalibrasi/
 ```
 
 ## Reproduksi Bagian B
@@ -80,3 +81,9 @@ Kejadian `dual_ac` diambil dari laporan nyala/mati AC #2 di grup WA (lihat `PEDO
 
 ## Penggunaan AI
 Claude (Anthropic) dipakai untuk membantu firmware, skrip analisis, dan draf laporan; rincian, bagian yang dikoreksi/ditolak, dan cara verifikasi ada di Tabel D.1 laporan.
+
+## Keterbatasan dan kontribusi
+- **Gangguan dan pengulangan:** gateway publik Wokwi terputus berulang kali (run 1 sampai 5), sehingga Bagian B dijalankan sekali penuh pada ESP32 fisik (16 Nov 2026 16.23 sampai 16.44 WIB). Perangkat Bagian A sempat gagal kirim 19 kali pada 9 Nov (di luar periode analisis).
+- **Batasan:** resolusi DHT11 1 °C; kalibrasi perbandingan terhadap termo-higrometer digital tanpa sertifikat (1 Des 2026, 18 pasangan; bias −0,24 °C dan −1,25 %RH, dataset tidak dikoreksi); kelas occupied tidak memiliki kejadian sehingga tidak dipakai; eksperimen protokol di LAN dengan satu run.
+- **Peran anggota:** Rio Adi Setiono 40 % (perangkat, firmware, dataset), Krisdiana 30 % (eksperimen protokol), Asa Purwaningsih 30 % (analisis dan laporan); form bertanda tangan ada di folder pengumpulan.
+- **Log penggunaan AI:** Tabel D.1 dan Tabel L.2a pada laporan.

@@ -1,1 +1,19 @@
-waktu_wib,ref_suhu_c,ref_rh,alat,catatan
+waktu_wib,ref_suhu_c,ref_suhu_f,ref_rh,kondisi,catatan
+2026-12-01 11:50,28.3,,53,idle_siang,kalibrasi/idle siang/11.50.png
+2026-12-01 11:55,28.6,,52,idle_siang,kalibrasi/idle siang/11.55.png
+2026-12-01 12:00,28.8,,52,idle_siang,kalibrasi/idle siang/12.00.png
+2026-12-01 12:05,28.9,,51,idle_siang,kalibrasi/idle siang/12.05.png
+2026-12-01 12:10,29.0,,51,idle_siang,kalibrasi/idle siang/12.10.png
+2026-12-01 12:15,29.1,,51,idle_siang,kalibrasi/idle siang/12.15.png
+2026-12-01 14:50,26.7,,50,dual_ac,kalibrasi/dual ac/14.50.png
+2026-12-01 14:55,26.6,,50,dual_ac,kalibrasi/dual ac/14.55.png
+2026-12-01 15:00,26.4,,50,dual_ac,kalibrasi/dual ac/15.00.png
+2026-12-01 15:05,26.3,,49,dual_ac,kalibrasi/dual ac/15.05.png
+2026-12-01 15:10,26.2,,49,dual_ac,kalibrasi/dual ac/15.10.png
+2026-12-01 15:15,26.1,,48,dual_ac,kalibrasi/dual ac/15.15.png
+2026-12-01 18:40,26.2,,50,idle_malam,kalibrasi/idle malam/18.40.png
+2026-12-01 18:45,26.1,,50,idle_malam,kalibrasi/idle malam/18.45.png
+2026-12-01 18:50,26.2,,50,idle_malam,kalibrasi/idle malam/18.50.png
+2026-12-01 18:55,26.2,,50,idle_malam,kalibrasi/idle malam/18.55.png
+2026-12-01 19:00,26.2,,51,idle_malam,kalibrasi/idle malam/19.00.png
+2026-12-01 19:05,26.2,,51,idle_malam,kalibrasi/idle malam/19.05.png

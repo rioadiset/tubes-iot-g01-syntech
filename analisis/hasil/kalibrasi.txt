@@ -1,0 +1,38 @@
+Kalibrasi perbandingan DHT11 vs termo-higrometer digital (rerata DHT11 ±2 menit)
+2026-12-01 11:50 [idle_siang] DHT11 28.53 °C vs acuan 28.30 °C (e +0.23) | DHT11  50.1 vs acuan  53.0 %RH (e -2.9)  n=7
+2026-12-01 11:55 [idle_siang] DHT11 28.49 °C vs acuan 28.60 °C (e -0.11) | DHT11  50.0 vs acuan  52.0 %RH (e -2.0)  n=8
+2026-12-01 12:00 [idle_siang] DHT11 28.44 °C vs acuan 28.80 °C (e -0.36) | DHT11  50.0 vs acuan  52.0 %RH (e -2.0)  n=8
+2026-12-01 12:05 [idle_siang] DHT11 28.44 °C vs acuan 28.90 °C (e -0.46) | DHT11  49.5 vs acuan  51.0 %RH (e -1.5)  n=8
+2026-12-01 12:10 [idle_siang] DHT11 28.36 °C vs acuan 29.00 °C (e -0.64) | DHT11  49.0 vs acuan  51.0 %RH (e -2.0)  n=8
+2026-12-01 12:15 [idle_siang] DHT11 28.60 °C vs acuan 29.10 °C (e -0.50) | DHT11  49.1 vs acuan  51.0 %RH (e -1.9)  n=8
+2026-12-01 14:50 [dual_ac] DHT11 26.60 °C vs acuan 26.70 °C (e -0.10) | DHT11  51.0 vs acuan  50.0 %RH (e +1.0)  n=8
+2026-12-01 14:55 [dual_ac] DHT11 26.65 °C vs acuan 26.60 °C (e +0.05) | DHT11  50.1 vs acuan  50.0 %RH (e +0.1)  n=8
+2026-12-01 15:00 [dual_ac] DHT11 25.35 °C vs acuan 26.40 °C (e -1.05) | DHT11  49.8 vs acuan  50.0 %RH (e -0.2)  n=8
+2026-12-01 15:05 [dual_ac] DHT11 25.49 °C vs acuan 26.30 °C (e -0.81) | DHT11  48.9 vs acuan  49.0 %RH (e -0.1)  n=8
+2026-12-01 15:10 [dual_ac] DHT11 25.43 °C vs acuan 26.20 °C (e -0.77) | DHT11  48.0 vs acuan  49.0 %RH (e -1.0)  n=8
+2026-12-01 15:15 [dual_ac] DHT11 25.38 °C vs acuan 26.10 °C (e -0.73) | DHT11  47.2 vs acuan  48.0 %RH (e -0.8)  n=8
+2026-12-01 18:40 [idle_malam] DHT11 26.35 °C vs acuan 26.20 °C (e +0.15) | DHT11  48.0 vs acuan  50.0 %RH (e -2.0)  n=2
+2026-12-01 18:45 [idle_malam] DHT11 26.29 °C vs acuan 26.10 °C (e +0.19) | DHT11  48.8 vs acuan  50.0 %RH (e -1.2)  n=8
+2026-12-01 18:50 [idle_malam] DHT11 26.45 °C vs acuan 26.20 °C (e +0.25) | DHT11  49.0 vs acuan  50.0 %RH (e -1.0)  n=8
+2026-12-01 18:55 [idle_malam] DHT11 26.34 °C vs acuan 26.20 °C (e +0.14) | DHT11  49.0 vs acuan  50.0 %RH (e -1.0)  n=8
+2026-12-01 19:00 [idle_malam] DHT11 26.36 °C vs acuan 26.20 °C (e +0.16) | DHT11  49.0 vs acuan  51.0 %RH (e -2.0)  n=8
+2026-12-01 19:05 [idle_malam] DHT11 26.30 °C vs acuan 26.20 °C (e +0.10) | DHT11  49.0 vs acuan  51.0 %RH (e -2.0)  n=8
+
+SUHU: n=18, rentang acuan 26.1 s.d. 29.1 °C
+  bias=-0.24 °C  SD=0.43  MAE=0.38  |e|maks=1.05
+  DALAM akurasi datasheet DHT11 ±2 °C
+  Koreksi offset: nilai_terkoreksi = DHT11 +0.24 °C
+    MAE sesudah koreksi offset = 0.38 °C
+  Koreksi linier: nilai_terkoreksi = 0.940 × DHT11 +1.86  (R² = 0.882)
+    MAE sesudah koreksi linier = 0.38 °C
+  Catatan: akurasi alat acuan ±1 °C (manual); selisih lebih kecil dari ini tidak bermakna.
+
+RH: n=18, rentang acuan 48.0 s.d. 53.0 %RH
+  bias=-1.25 %RH  SD=0.97  MAE=1.37  |e|maks=2.86
+  DALAM akurasi datasheet DHT11 ±5 %RH
+  Koreksi offset: nilai_terkoreksi = DHT11 +1.25 %RH
+    MAE sesudah koreksi offset = 0.78 %RH
+  Koreksi linier: nilai_terkoreksi = 0.802 × DHT11 +10.97  (R² = 0.365)
+    MAE sesudah koreksi linier = 0.80 %RH
+  Catatan: akurasi alat acuan ±5 %RH (manual); selisih lebih kecil dari ini tidak bermakna.
+
