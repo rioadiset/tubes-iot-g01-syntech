@@ -1,0 +1,324 @@
+{
+ "kelengkapan": [
+  {
+   "rentang": "Seluruh rekaman",
+   "mulai": "2026-11-07 16:04:53",
+   "selesai": "2026-11-18 18:02:03",
+   "diterima": "31827",
+   "seharusnya": "31914",
+   "kelengkapan_%": "99.73",
+   "celah_>5_menit": "0",
+   "celah_maks_s": "188.0"
+  },
+  {
+   "rentang": "Periode analisis",
+   "mulai": "2026-11-11 18:00:00",
+   "selesai": "2026-11-18 18:00:00",
+   "diterima": "20119",
+   "seharusnya": "20160",
+   "kelengkapan_%": "99.8",
+   "celah_>5_menit": "0",
+   "celah_maks_s": "51.0"
+  }
+ ],
+ "celah_5menit": [],
+ "tidak_valid_periode": 0,
+ "tidak_valid_seluruh": 6,
+ "menit": 10080,
+ "menit_kosong": 0,
+ "menit_interpolasi": 0,
+ "hampel_suhu": 31,
+ "outlier_z": {
+  "outlier_suhu": 12,
+  "outlier_kelembapan": 202,
+  "outlier_rssi": 33
+ },
+ "kelas": {
+  "anomali": {
+   "menit": 1240,
+   "latih": 0
+  },
+  "dual_ac": {
+   "menit": 1626,
+   "latih": 1556
+  },
+  "idle_malam": {
+   "menit": 4228,
+   "latih": 4168
+  },
+  "idle_siang": {
+   "menit": 2986,
+   "latih": 2886
+  }
+ },
+ "kejadian": {
+  "ac1_ubah": 1,
+  "dual_ac": 5
+ },
+ "uji_kelas": [
+  {
+   "perbandingan": "dual_ac vs idle_siang (jam 11.00 hingga 16.00)",
+   "besaran": "suhu",
+   "n_jam": "13 / 18",
+   "rerata": "25.98 / 28.08",
+   "selisih": -2.1,
+   "p_MannWhitney": 3.4e-05,
+   "cohen_d": -2.23
+  },
+  {
+   "perbandingan": "dual_ac vs idle_siang (jam 11.00 hingga 16.00)",
+   "besaran": "rh",
+   "n_jam": "13 / 18",
+   "rerata": "45.59 / 48.39",
+   "selisih": -2.8,
+   "p_MannWhitney": 8e-05,
+   "cohen_d": -1.51
+  },
+  {
+   "perbandingan": "dual_ac vs idle_siang",
+   "besaran": "suhu",
+   "n_jam": "26 / 49",
+   "rerata": "25.13 / 27.05",
+   "selisih": -1.92,
+   "p_MannWhitney": 2.2e-07,
+   "cohen_d": -1.63
+  },
+  {
+   "perbandingan": "idle_siang vs idle_malam",
+   "besaran": "suhu",
+   "n_jam": "49 / 71",
+   "rerata": "27.05 / 24.92",
+   "selisih": 2.13,
+   "p_MannWhitney": 6.5e-18,
+   "cohen_d": 2.33
+  },
+  {
+   "perbandingan": "idle_siang vs idle_malam",
+   "besaran": "rh",
+   "n_jam": "49 / 71",
+   "rerata": "47.48 / 45.27",
+   "selisih": 2.21,
+   "p_MannWhitney": 1.5e-09,
+   "cohen_d": 1.1
+  }
+ ],
+ "desk_kelas": "           suhu_c                            kelembapan_rh                         \n            count   mean   std    min    max         count   mean   std   min   max\nkelas                                                                              \ndual_ac      1556  25.13  1.31  22.55  28.60          1556  45.05  1.51  42.0  51.0\nidle_malam   4168  24.93  0.75  23.00  26.85          4168  45.26  1.48  43.0  51.0\nidle_siang   2886  27.03  1.12  24.00  29.90          2886  47.48  2.54  44.0  56.0",
+ "dataset_bersih": {
+  "baris": 10080,
+  "kolom": 17,
+  "pakai_latih": 8610
+ },
+ "aturan": {
+  "ma_menit": 10,
+  "jeda_menit": 15,
+  "turun_c": 1.0,
+  "panas_c": 28.5,
+  "gabung_menit": 30,
+  "persentil95_suhu": 28.35
+ },
+ "batch": {
+  "jam": 168,
+  "jam_terpanas": "2026-11-18 13:00:00",
+  "suhu_maks": 29.9,
+  "jam_terdingin": "2026-11-16 20:00:00",
+  "suhu_min": 22.2
+ },
+ "evaluasi": {
+  "kejadian": 5,
+  "benar": 5,
+  "terlewat": 0,
+  "alarm_palsu": 3,
+  "latensi_median_menit": 21.0,
+  "latensi": [
+   21.0,
+   22.0,
+   22.0,
+   16.0,
+   -2.0
+  ],
+  "palsu": [
+   "2026-11-12 15:18:00",
+   "2026-11-15 16:36:00",
+   "2026-11-15 20:07:00"
+  ]
+ },
+ "turun_maks_ma5_5menit": -1.23,
+ "sweep": [
+  {
+   "MA_menit": 5,
+   "jeda_menit": 5,
+   "turun_c": 0.8,
+   "benar": 5,
+   "terlewat": 0,
+   "alarm_palsu": 18
+  },
+  {
+   "MA_menit": 5,
+   "jeda_menit": 5,
+   "turun_c": 1.0,
+   "benar": 5,
+   "terlewat": 0,
+   "alarm_palsu": 6
+  },
+  {
+   "MA_menit": 5,
+   "jeda_menit": 5,
+   "turun_c": 1.2,
+   "benar": 1,
+   "terlewat": 4,
+   "alarm_palsu": 1
+  },
+  {
+   "MA_menit": 5,
+   "jeda_menit": 10,
+   "turun_c": 0.8,
+   "benar": 5,
+   "terlewat": 0,
+   "alarm_palsu": 17
+  },
+  {
+   "MA_menit": 5,
+   "jeda_menit": 10,
+   "turun_c": 1.0,
+   "benar": 5,
+   "terlewat": 0,
+   "alarm_palsu": 9
+  },
+  {
+   "MA_menit": 5,
+   "jeda_menit": 10,
+   "turun_c": 1.2,
+   "benar": 2,
+   "terlewat": 3,
+   "alarm_palsu": 1
+  },
+  {
+   "MA_menit": 5,
+   "jeda_menit": 15,
+   "turun_c": 0.8,
+   "benar": 5,
+   "terlewat": 0,
+   "alarm_palsu": 17
+  },
+  {
+   "MA_menit": 5,
+   "jeda_menit": 15,
+   "turun_c": 1.0,
+   "benar": 5,
+   "terlewat": 0,
+   "alarm_palsu": 11
+  },
+  {
+   "MA_menit": 5,
+   "jeda_menit": 15,
+   "turun_c": 1.2,
+   "benar": 4,
+   "terlewat": 1,
+   "alarm_palsu": 2
+  },
+  {
+   "MA_menit": 10,
+   "jeda_menit": 5,
+   "turun_c": 0.8,
+   "benar": 0,
+   "terlewat": 5,
+   "alarm_palsu": 0
+  },
+  {
+   "MA_menit": 10,
+   "jeda_menit": 5,
+   "turun_c": 1.0,
+   "benar": 0,
+   "terlewat": 5,
+   "alarm_palsu": 0
+  },
+  {
+   "MA_menit": 10,
+   "jeda_menit": 5,
+   "turun_c": 1.2,
+   "benar": 0,
+   "terlewat": 5,
+   "alarm_palsu": 0
+  },
+  {
+   "MA_menit": 10,
+   "jeda_menit": 10,
+   "turun_c": 0.8,
+   "benar": 5,
+   "terlewat": 0,
+   "alarm_palsu": 7
+  },
+  {
+   "MA_menit": 10,
+   "jeda_menit": 10,
+   "turun_c": 1.0,
+   "benar": 4,
+   "terlewat": 1,
+   "alarm_palsu": 2
+  },
+  {
+   "MA_menit": 10,
+   "jeda_menit": 10,
+   "turun_c": 1.2,
+   "benar": 1,
+   "terlewat": 4,
+   "alarm_palsu": 0
+  },
+  {
+   "MA_menit": 10,
+   "jeda_menit": 15,
+   "turun_c": 0.8,
+   "benar": 5,
+   "terlewat": 0,
+   "alarm_palsu": 8
+  },
+  {
+   "MA_menit": 10,
+   "jeda_menit": 15,
+   "turun_c": 1.0,
+   "benar": 5,
+   "terlewat": 0,
+   "alarm_palsu": 3
+  },
+  {
+   "MA_menit": 10,
+   "jeda_menit": 15,
+   "turun_c": 1.2,
+   "benar": 1,
+   "terlewat": 4,
+   "alarm_palsu": 1
+  },
+  {
+   "MA_menit": 1,
+   "jeda_menit": 5,
+   "turun_c": 2.0,
+   "benar": 0,
+   "terlewat": 5,
+   "alarm_palsu": 0
+  }
+ ],
+ "sqlite": {
+  "pembacaan": 31827,
+  "label": 6,
+  "query": [
+   {
+    "kelas": "ac1_ubah",
+    "n": 2476,
+    "suhu_rerata": 25.21,
+    "rh_rerata": 45.59
+   },
+   {
+    "kelas": "dual_ac",
+    "n": 3244,
+    "suhu_rerata": 25.19,
+    "rh_rerata": 45.18
+   },
+   {
+    "kelas": "tanpa_label",
+    "n": 14399,
+    "suhu_rerata": 25.78,
+    "rh_rerata": 46.17
+   }
+  ]
+ }
+}
