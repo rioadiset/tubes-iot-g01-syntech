@@ -36,7 +36,7 @@ uas/                      dataset siap pakai untuk UAS (lihat uas/README_UAS.md)
 bukti/                    foto instalasi, screenshot channel, bukti kejadian
 kalibrasi/                foto bacaan alat acuan saat kalibrasi (nama berkas = jam)
 laporan/                  laporan (DOCX/PDF) dan gambar laporan
-pengolahan/               notebook pengolahan data, dataset_bersih.csv, tubes_iot.db (Minggu 11)
+pengolahan/               notebook Tugas Minggu 11, dataset_bersih.csv, grafik
 PEDOMAN_LABEL.md          definisi kelas, aturan overlap, sumber label
 ```
 
@@ -81,14 +81,13 @@ export PIC=Rio
 Kejadian `dual_ac` diambil dari laporan nyala/mati AC #2 di grup WA (lihat `PEDOMAN_LABEL.md` §3).
 
 ## Pengolahan lanjutan (Minggu 11): dataset_bersih.csv
-Notebook `pengolahan/pengolahan_data_tubes.ipynb` mengolah `data/feeds_20261118_1801.csv` + `data/label_log.csv` (tidak diubah):
-WIB, kelengkapan dan celah > 5 menit, outlier, resampling 1 menit, label, uji beda kelas, deteksi real-time (MA 10 menit),
-ringkasan batch per jam, evaluasi terhadap label, visualisasi, dan database SQLite (`pengolahan/tubes_iot.db`).
+Notebook `pengolahan/Tugas_Minggu11_G01_SYNTECH.ipynb` (dari kerangka dosen) mengolah `data/feeds_20261118_1801.csv` + `data/label_log.csv` (tidak diubah):
+WIB, kelengkapan dan celah > 5 menit, outlier, resampling 1 menit, label dari label_log, lalu tiga grafik (Area Chart, Box-and-whisker, Heat Map) dengan keputusan untuk UAS.
 ```bash
-pip install pandas numpy matplotlib scipy jupyter
-cd pengolahan && jupyter nbconvert --to notebook --execute --inplace pengolahan_data_tubes.ipynb   # atau Restart & Run All
+pip install pandas numpy matplotlib jupyter
+cd pengolahan && jupyter nbconvert --to notebook --execute --inplace Tugas_Minggu11_G01_SYNTECH.ipynb   # atau Restart & Run All
 ```
-Keluaran: `pengolahan/dataset_bersih.csv` (bahan UAS), `ringkasan_per_jam.csv`, `ringkasan.json`, `gambar/`. Laporan: `laporan/Laporan_Lanjutan_Tubes_IoT_G01_SYNTECH.pdf`.
+Keluaran: `pengolahan/dataset_bersih.csv` (waktu | suhu | kelembapan | kelas; bahan UAS), `grafik1-3.png`, `ringkasan_minggu11.json`. Laporan: `laporan/Laporan_Tugas_Minggu11_G01_SYNTECH.pdf`.
 
 ## Penggunaan AI
 Claude (Anthropic) dipakai untuk membantu firmware, skrip analisis, dan draf laporan; rincian, bagian yang dikoreksi/ditolak, dan cara verifikasi ada di Tabel D.1 laporan.

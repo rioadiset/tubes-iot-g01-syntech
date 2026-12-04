@@ -1,0 +1,167 @@
+{
+ "zona": {
+  "asal": "2026-11-07T09:04:53+00:00",
+  "wib": "2026-11-07 16:04:53+07:00"
+ },
+ "Seluruh ekspor": {
+  "mulai": "2026-11-07 16:04:53+07:00",
+  "selesai": "2026-11-18 18:02:03+07:00",
+  "expected": 31914,
+  "received": 31827,
+  "kelengkapan": 99.73,
+  "celah_5menit": 0,
+  "celah_maks_s": 188.0
+ },
+ "Periode label": {
+  "mulai": "2026-11-11 18:00:00+07:00",
+  "selesai": "2026-11-18 18:00:00+07:00",
+  "expected": 20160,
+  "received": 20119,
+  "kelengkapan": 99.8,
+  "celah_5menit": 0,
+  "celah_maks_s": 51.0
+ },
+ "tidak_valid": 0,
+ "iqr_suhu": {
+  "bawah": 21.75,
+  "atas": 29.35,
+  "n": 133,
+  "jam": {
+   "13": 64,
+   "12": 37,
+   "14": 32
+  }
+ },
+ "iqr_kelembapan": {
+  "bawah": 39.5,
+  "atas": 51.5,
+  "n": 610,
+  "jam": {
+   "12": 120,
+   "17": 119,
+   "13": 119,
+   "19": 106
+  }
+ },
+ "hampel": {
+  "terdeteksi": 34,
+  "dekat_label_dibiarkan": 5,
+  "dikoreksi": 29
+ },
+ "resample": {
+  "sebelum": 20119,
+  "sesudah": 10080,
+  "kosong": {
+   "suhu": 0,
+   "kelembapan": 0
+  }
+ },
+ "tanpa_label": 7214,
+ "dibuang": {
+  "ac1_ubah": 1240
+ },
+ "kelas": {
+  "idle": 7214,
+  "dual_ac": 1626
+ },
+ "baris": 8840,
+ "kolom": 4,
+ "kejadian": {
+  "dual_ac": 5,
+  "ac1_ubah": 1
+ },
+ "stat": {
+  "dual_ac": {
+   "suhu_mean": 25.19,
+   "suhu_min": 22.2,
+   "suhu_max": 29.45,
+   "kelembapan_mean": 45.17,
+   "kelembapan_min": 42.0,
+   "kelembapan_max": 53.0
+  },
+  "idle": {
+   "suhu_mean": 25.78,
+   "suhu_min": 23.0,
+   "suhu_max": 29.9,
+   "kelembapan_mean": 46.17,
+   "kelembapan_min": 43.0,
+   "kelembapan_max": 56.0
+  }
+ },
+ "jam_sama": {
+  "dual_ac": {
+   "suhu": 26.07,
+   "kelembapan": 45.76
+  },
+  "idle": {
+   "suhu": 28.0,
+   "kelembapan": 48.35
+  }
+ },
+ "idle_siang_malam": {
+  "siang_08_20": 26.98,
+  "malam_20_08": 24.93
+ },
+ "respons_ac2": [
+  {
+   "event": 2,
+   "awal": 27.42,
+   "turun_60mnt": -1.38,
+   "menit_sampai_turun_1C": 32
+  },
+  {
+   "event": 3,
+   "awal": 26.47,
+   "turun_60mnt": -1.11,
+   "menit_sampai_turun_1C": 22
+  },
+  {
+   "event": 4,
+   "awal": 28.43,
+   "turun_60mnt": -1.12,
+   "menit_sampai_turun_1C": 25
+  },
+  {
+   "event": 5,
+   "awal": 28.5,
+   "turun_60mnt": -2.9,
+   "menit_sampai_turun_1C": 16
+  },
+  {
+   "event": 6,
+   "awal": 28.49,
+   "turun_60mnt": -2.13,
+   "menit_sampai_turun_1C": 25
+  }
+ ],
+ "box": {
+  "suhu": {
+   "idle": {
+    "q1": 24.75,
+    "median": 25.55,
+    "q3": 26.55
+   },
+   "dual_ac": {
+    "q1": 23.9,
+    "median": 25.2,
+    "q3": 26.3875
+   }
+  },
+  "kelembapan": {
+   "idle": {
+    "q1": 45.0,
+    "median": 45.5,
+    "q3": 47.0
+   },
+   "dual_ac": {
+    "q1": 44.0,
+    "median": 45.0,
+    "q3": 46.0
+   }
+  }
+ },
+ "heatmap": {
+  "siang_12_15": 27.08,
+  "malam_00_05": 24.79
+ }
+}
