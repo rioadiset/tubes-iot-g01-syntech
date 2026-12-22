@@ -1,0 +1,459 @@
+{
+ "kejadian": [
+  {
+   "kelas": "dual_ac",
+   "event_id": "2",
+   "mulai": "2026-11-13 09:46:00+07:00",
+   "selesai": "2026-11-13 16:24:00+07:00",
+   "baris": "399"
+  },
+  {
+   "kelas": "dual_ac",
+   "event_id": "4",
+   "mulai": "2026-11-13 18:10:00+07:00",
+   "selesai": "2026-11-13 19:00:00+07:00",
+   "baris": "51"
+  },
+  {
+   "kelas": "dual_ac",
+   "event_id": "6",
+   "mulai": "2026-11-16 12:10:00+07:00",
+   "selesai": "2026-11-16 20:15:00+07:00",
+   "baris": "486"
+  },
+  {
+   "kelas": "dual_ac",
+   "event_id": "8",
+   "mulai": "2026-11-17 12:37:00+07:00",
+   "selesai": "2026-11-17 21:15:00+07:00",
+   "baris": "519"
+  },
+  {
+   "kelas": "dual_ac",
+   "event_id": "10",
+   "mulai": "2026-11-18 14:40:00+07:00",
+   "selesai": "2026-11-18 17:30:00+07:00",
+   "baris": "171"
+  },
+  {
+   "kelas": "idle",
+   "event_id": "1",
+   "mulai": "2026-11-12 14:40:00+07:00",
+   "selesai": "2026-11-13 09:45:00+07:00",
+   "baris": "1146"
+  },
+  {
+   "kelas": "idle",
+   "event_id": "3",
+   "mulai": "2026-11-13 16:25:00+07:00",
+   "selesai": "2026-11-13 18:09:00+07:00",
+   "baris": "105"
+  },
+  {
+   "kelas": "idle",
+   "event_id": "5",
+   "mulai": "2026-11-13 19:01:00+07:00",
+   "selesai": "2026-11-16 12:09:00+07:00",
+   "baris": "3909"
+  },
+  {
+   "kelas": "idle",
+   "event_id": "7",
+   "mulai": "2026-11-16 20:16:00+07:00",
+   "selesai": "2026-11-17 12:36:00+07:00",
+   "baris": "981"
+  },
+  {
+   "kelas": "idle",
+   "event_id": "9",
+   "mulai": "2026-11-17 21:16:00+07:00",
+   "selesai": "2026-11-18 14:39:00+07:00",
+   "baris": "1044"
+  },
+  {
+   "kelas": "idle",
+   "event_id": "11",
+   "mulai": "2026-11-18 17:31:00+07:00",
+   "selesai": "2026-11-18 17:59:00+07:00",
+   "baris": "29"
+  }
+ ],
+ "baris_kelas": {
+  "idle": 7214,
+  "dual_ac": 1626
+ },
+ "split_baris": {
+  "idle": {
+   "latih": 5160,
+   "uji": 2054,
+   "porsi_uji_%": 28.5
+  },
+  "dual_ac": {
+   "latih": 936,
+   "uji": 690,
+   "porsi_uji_%": 42.4
+  }
+ },
+ "ev_latih": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6
+ ],
+ "ev_uji": [
+  7,
+  8,
+  9,
+  10,
+  11
+ ],
+ "scaler": {
+  "mean": {
+   "suhu": 25.96,
+   "kelembapan": 46.101,
+   "d_suhu": -0.005,
+   "d_kelembapan": -0.032,
+   "sd_suhu": 0.268,
+   "sd_kelembapan": 0.286,
+   "rg_suhu": 0.994,
+   "rg_kelembapan": 0.845
+  },
+  "std": {
+   "suhu": 1.15,
+   "kelembapan": 2.075,
+   "d_suhu": 0.518,
+   "d_kelembapan": 1.013,
+   "sd_suhu": 0.115,
+   "sd_kelembapan": 0.316,
+   "rg_suhu": 0.378,
+   "rg_kelembapan": 0.935
+  }
+ },
+ "tabel_fitur": {
+  "suhu": {
+   "korelasi_dg_dual_ac": -0.189,
+   "rerata_idle": 26.049,
+   "rerata_dual_ac": 25.43
+  },
+  "kelembapan": {
+   "korelasi_dg_dual_ac": -0.21,
+   "rerata_idle": 46.28,
+   "rerata_dual_ac": 45.034
+  },
+  "d_suhu": {
+   "korelasi_dg_dual_ac": -0.167,
+   "rerata_idle": 0.031,
+   "rerata_dual_ac": -0.217
+  },
+  "d_kelembapan": {
+   "korelasi_dg_dual_ac": -0.149,
+   "rerata_idle": 0.029,
+   "rerata_dual_ac": -0.4
+  },
+  "sd_suhu": {
+   "korelasi_dg_dual_ac": 0.098,
+   "rerata_idle": 0.264,
+   "rerata_dual_ac": 0.296
+  },
+  "sd_kelembapan": {
+   "korelasi_dg_dual_ac": 0.192,
+   "rerata_idle": 0.261,
+   "rerata_dual_ac": 0.435
+  },
+  "rg_suhu": {
+   "korelasi_dg_dual_ac": 0.096,
+   "rerata_idle": 0.979,
+   "rerata_dual_ac": 1.082
+  },
+  "rg_kelembapan": {
+   "korelasi_dg_dual_ac": 0.2,
+   "rerata_idle": 0.769,
+   "rerata_dual_ac": 1.302
+  }
+ },
+ "ablasi": [
+  {
+   "W_menit": 15,
+   "himpunan": "mentah (suhu, kelembapan)",
+   "n_latih": 6012,
+   "kejadian_dual_latih": 3,
+   "cv_macroF1": 0.211,
+   "cv_sd": 0.07
+  },
+  {
+   "W_menit": 15,
+   "himpunan": "semua 8 fitur",
+   "n_latih": 6012,
+   "kejadian_dual_latih": 3,
+   "cv_macroF1": 0.39,
+   "cv_sd": 0.184
+  },
+  {
+   "W_menit": 15,
+   "himpunan": "tanpa suhu absolut (7)",
+   "n_latih": 6012,
+   "kejadian_dual_latih": 3,
+   "cv_macroF1": 0.549,
+   "cv_sd": 0.235
+  },
+  {
+   "W_menit": 15,
+   "himpunan": "tanpa suhu absolut dan rg_suhu (6)",
+   "n_latih": 6012,
+   "kejadian_dual_latih": 3,
+   "cv_macroF1": 0.565,
+   "cv_sd": 0.248
+  },
+  {
+   "W_menit": 30,
+   "himpunan": "mentah (suhu, kelembapan)",
+   "n_latih": 5922,
+   "kejadian_dual_latih": 3,
+   "cv_macroF1": 0.244,
+   "cv_sd": 0.086
+  },
+  {
+   "W_menit": 30,
+   "himpunan": "semua 8 fitur",
+   "n_latih": 5922,
+   "kejadian_dual_latih": 3,
+   "cv_macroF1": 0.364,
+   "cv_sd": 0.17
+  },
+  {
+   "W_menit": 30,
+   "himpunan": "tanpa suhu absolut (7)",
+   "n_latih": 5922,
+   "kejadian_dual_latih": 3,
+   "cv_macroF1": 0.518,
+   "cv_sd": 0.221
+  },
+  {
+   "W_menit": 30,
+   "himpunan": "tanpa suhu absolut dan rg_suhu (6)",
+   "n_latih": 5922,
+   "kejadian_dual_latih": 3,
+   "cv_macroF1": 0.574,
+   "cv_sd": 0.285
+  },
+  {
+   "W_menit": 60,
+   "himpunan": "mentah (suhu, kelembapan)",
+   "n_latih": 5750,
+   "kejadian_dual_latih": 2,
+   "cv_macroF1": 0.21,
+   "cv_sd": 0.073
+  },
+  {
+   "W_menit": 60,
+   "himpunan": "semua 8 fitur",
+   "n_latih": 5750,
+   "kejadian_dual_latih": 2,
+   "cv_macroF1": 0.3,
+   "cv_sd": 0.143
+  },
+  {
+   "W_menit": 60,
+   "himpunan": "tanpa suhu absolut (7)",
+   "n_latih": 5750,
+   "kejadian_dual_latih": 2,
+   "cv_macroF1": 0.407,
+   "cv_sd": 0.122
+  },
+  {
+   "W_menit": 60,
+   "himpunan": "tanpa suhu absolut dan rg_suhu (6)",
+   "n_latih": 5750,
+   "kejadian_dual_latih": 2,
+   "cv_macroF1": 0.553,
+   "cv_sd": 0.269
+  }
+ ],
+ "suhu_jam": {
+  "siang_12_15": 28.0,
+  "malam_00_05": 25.17,
+  "dual": 25.43
+ },
+ "final": {
+  "W": 30,
+  "fitur": [
+   "kelembapan",
+   "d_suhu",
+   "d_kelembapan",
+   "sd_suhu",
+   "sd_kelembapan",
+   "rg_kelembapan"
+  ],
+  "latih": {
+   "idle": 5073,
+   "dual_ac": 849
+  },
+  "uji": {
+   "idle": 1967,
+   "dual_ac": 632
+  }
+ },
+ "param": {
+  "LogisticRegression": {
+   "best": {
+    "C": 0.01
+   },
+   "cv": 0.58
+  },
+  "RandomForest": {
+   "best": {
+    "max_depth": 3,
+    "min_samples_leaf": 1
+   },
+   "cv": 0.448
+  }
+ },
+ "hasil": [
+  {
+   "model": "Baseline_mayoritas",
+   "akurasi": 0.757,
+   "macro_F1": 0.431,
+   "F1_dual_ac": 0.0,
+   "F1_idle": 0.862
+  },
+  {
+   "model": "LogisticRegression",
+   "akurasi": 0.7,
+   "macro_F1": 0.674,
+   "F1_dual_ac": 0.583,
+   "F1_idle": 0.766
+  },
+  {
+   "model": "RandomForest",
+   "akurasi": 0.678,
+   "macro_F1": 0.648,
+   "F1_dual_ac": 0.545,
+   "F1_idle": 0.751
+  }
+ ],
+ "terbaik": "LogisticRegression",
+ "per_kelas": {
+  "dual_ac": {
+   "precision": 0.44,
+   "recall": 0.862,
+   "f1": 0.583,
+   "n": 632
+  },
+  "idle": {
+   "precision": 0.936,
+   "recall": 0.648,
+   "f1": 0.766,
+   "n": 1967
+  }
+ },
+ "salah": {
+  "idle -> dual_ac": 693,
+  "dual_ac -> idle": 87
+ },
+ "per_ev": [
+  {
+   "event_id": "7",
+   "kelas": "idle",
+   "mulai": "2026-11-16 20:45:00+07:00",
+   "total": "952",
+   "salah": "364",
+   "persen_salah": "38.2"
+  },
+  {
+   "event_id": "8",
+   "kelas": "dual_ac",
+   "mulai": "2026-11-17 13:06:00+07:00",
+   "total": "490",
+   "salah": "87",
+   "persen_salah": "17.8"
+  },
+  {
+   "event_id": "9",
+   "kelas": "idle",
+   "mulai": "2026-11-17 21:45:00+07:00",
+   "total": "1015",
+   "salah": "329",
+   "persen_salah": "32.4"
+  },
+  {
+   "event_id": "10",
+   "kelas": "dual_ac",
+   "mulai": "2026-11-18 15:09:00+07:00",
+   "total": "142",
+   "salah": "0",
+   "persen_salah": "0.0"
+  }
+ ],
+ "fp_jam": {
+  "0": 47.5,
+  "1": 42.5,
+  "2": 58.3,
+  "3": 84.2,
+  "4": 66.7,
+  "5": 50.0,
+  "6": 36.7,
+  "7": 21.7,
+  "8": 38.3,
+  "9": 1.7,
+  "10": 0.0,
+  "11": 0.8,
+  "12": 0.0,
+  "13": 0.0,
+  "14": 20.0,
+  "20": 100.0,
+  "21": 45.3,
+  "22": 48.3,
+  "23": 33.3
+ },
+ "banding": {
+  "kelembapan": {
+   "idle_salah": 44.704,
+   "idle_benar": 46.496,
+   "dual_ac": 44.502
+  },
+  "d_suhu": {
+   "idle_salah": -0.171,
+   "idle_benar": 0.332,
+   "dual_ac": -0.327
+  },
+  "d_kelembapan": {
+   "idle_salah": -0.027,
+   "idle_benar": 0.247,
+   "dual_ac": -0.444
+  },
+  "sd_suhu": {
+   "idle_salah": 0.339,
+   "idle_benar": 0.305,
+   "dual_ac": 0.311
+  },
+  "sd_kelembapan": {
+   "idle_salah": 0.275,
+   "idle_benar": 0.233,
+   "dual_ac": 0.42
+  },
+  "rg_kelembapan": {
+   "idle_salah": 0.833,
+   "idle_benar": 0.725,
+   "dual_ac": 1.211
+  },
+  "suhu": {
+   "idle_salah": 24.114,
+   "idle_benar": 25.738,
+   "dual_ac": 24.416
+  }
+ },
+ "recall_awal_akhir": [
+  0.95,
+  0.853
+ ],
+ "importance": {
+  "kelembapan": 0.407,
+  "sd_kelembapan": 0.253,
+  "rg_kelembapan": 0.149,
+  "d_suhu": 0.084,
+  "d_kelembapan": 0.056,
+  "sd_suhu": 0.052
+ }
+}
