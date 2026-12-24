@@ -1,4 +1,4 @@
 model,akurasi,macro_F1,F1_dual_ac,F1_idle
 Baseline_mayoritas,0.757,0.431,0.0,0.862
 LogisticRegression,0.7,0.674,0.583,0.766
-RandomForest,0.678,0.648,0.545,0.751
+RandomForest,0.684,0.653,0.55,0.757

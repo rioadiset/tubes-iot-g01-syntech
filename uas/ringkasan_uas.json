@@ -179,96 +179,96 @@
    "himpunan": "mentah (suhu, kelembapan)",
    "n_latih": 6012,
    "kejadian_dual_latih": 3,
-   "cv_macroF1": 0.211,
-   "cv_sd": 0.07
+   "cv_macroF1": 0.279,
+   "cv_sd": 0.1
   },
   {
    "W_menit": 15,
    "himpunan": "semua 8 fitur",
    "n_latih": 6012,
    "kejadian_dual_latih": 3,
-   "cv_macroF1": 0.39,
-   "cv_sd": 0.184
+   "cv_macroF1": 0.531,
+   "cv_sd": 0.281
   },
   {
    "W_menit": 15,
    "himpunan": "tanpa suhu absolut (7)",
    "n_latih": 6012,
    "kejadian_dual_latih": 3,
-   "cv_macroF1": 0.549,
-   "cv_sd": 0.235
+   "cv_macroF1": 0.592,
+   "cv_sd": 0.249
   },
   {
    "W_menit": 15,
    "himpunan": "tanpa suhu absolut dan rg_suhu (6)",
    "n_latih": 6012,
    "kejadian_dual_latih": 3,
-   "cv_macroF1": 0.565,
-   "cv_sd": 0.248
+   "cv_macroF1": 0.597,
+   "cv_sd": 0.249
   },
   {
    "W_menit": 30,
    "himpunan": "mentah (suhu, kelembapan)",
    "n_latih": 5922,
    "kejadian_dual_latih": 3,
-   "cv_macroF1": 0.244,
-   "cv_sd": 0.086
+   "cv_macroF1": 0.31,
+   "cv_sd": 0.101
   },
   {
    "W_menit": 30,
    "himpunan": "semua 8 fitur",
    "n_latih": 5922,
    "kejadian_dual_latih": 3,
-   "cv_macroF1": 0.364,
+   "cv_macroF1": 0.557,
+   "cv_sd": 0.319
+  },
+  {
+   "W_menit": 30,
+   "himpunan": "tanpa suhu absolut (7)",
+   "n_latih": 5922,
+   "kejadian_dual_latih": 3,
+   "cv_macroF1": 0.601,
+   "cv_sd": 0.281
+  },
+  {
+   "W_menit": 30,
+   "himpunan": "tanpa suhu absolut dan rg_suhu (6)",
+   "n_latih": 5922,
+   "kejadian_dual_latih": 3,
+   "cv_macroF1": 0.605,
+   "cv_sd": 0.28
+  },
+  {
+   "W_menit": 60,
+   "himpunan": "mentah (suhu, kelembapan)",
+   "n_latih": 5750,
+   "kejadian_dual_latih": 2,
+   "cv_macroF1": 0.11,
+   "cv_sd": 0.012
+  },
+  {
+   "W_menit": 60,
+   "himpunan": "semua 8 fitur",
+   "n_latih": 5750,
+   "kejadian_dual_latih": 2,
+   "cv_macroF1": 0.165,
+   "cv_sd": 0.067
+  },
+  {
+   "W_menit": 60,
+   "himpunan": "tanpa suhu absolut (7)",
+   "n_latih": 5750,
+   "kejadian_dual_latih": 2,
+   "cv_macroF1": 0.214,
+   "cv_sd": 0.108
+  },
+  {
+   "W_menit": 60,
+   "himpunan": "tanpa suhu absolut dan rg_suhu (6)",
+   "n_latih": 5750,
+   "kejadian_dual_latih": 2,
+   "cv_macroF1": 0.273,
    "cv_sd": 0.17
-  },
-  {
-   "W_menit": 30,
-   "himpunan": "tanpa suhu absolut (7)",
-   "n_latih": 5922,
-   "kejadian_dual_latih": 3,
-   "cv_macroF1": 0.518,
-   "cv_sd": 0.221
-  },
-  {
-   "W_menit": 30,
-   "himpunan": "tanpa suhu absolut dan rg_suhu (6)",
-   "n_latih": 5922,
-   "kejadian_dual_latih": 3,
-   "cv_macroF1": 0.574,
-   "cv_sd": 0.285
-  },
-  {
-   "W_menit": 60,
-   "himpunan": "mentah (suhu, kelembapan)",
-   "n_latih": 5750,
-   "kejadian_dual_latih": 2,
-   "cv_macroF1": 0.21,
-   "cv_sd": 0.073
-  },
-  {
-   "W_menit": 60,
-   "himpunan": "semua 8 fitur",
-   "n_latih": 5750,
-   "kejadian_dual_latih": 2,
-   "cv_macroF1": 0.3,
-   "cv_sd": 0.143
-  },
-  {
-   "W_menit": 60,
-   "himpunan": "tanpa suhu absolut (7)",
-   "n_latih": 5750,
-   "kejadian_dual_latih": 2,
-   "cv_macroF1": 0.407,
-   "cv_sd": 0.122
-  },
-  {
-   "W_menit": 60,
-   "himpunan": "tanpa suhu absolut dan rg_suhu (6)",
-   "n_latih": 5750,
-   "kejadian_dual_latih": 2,
-   "cv_macroF1": 0.553,
-   "cv_sd": 0.269
   }
  ],
  "suhu_jam": {
@@ -300,14 +300,14 @@
    "best": {
     "C": 0.01
    },
-   "cv": 0.58
+   "cv": 0.607
   },
   "RandomForest": {
    "best": {
     "max_depth": 3,
     "min_samples_leaf": 1
    },
-   "cv": 0.448
+   "cv": 0.597
   }
  },
  "hasil": [
@@ -327,10 +327,10 @@
   },
   {
    "model": "RandomForest",
-   "akurasi": 0.678,
-   "macro_F1": 0.648,
-   "F1_dual_ac": 0.545,
-   "F1_idle": 0.751
+   "akurasi": 0.684,
+   "macro_F1": 0.653,
+   "F1_dual_ac": 0.55,
+   "F1_idle": 0.757
   }
  ],
  "terbaik": "LogisticRegression",
@@ -449,11 +449,11 @@
   0.853
  ],
  "importance": {
-  "kelembapan": 0.407,
-  "sd_kelembapan": 0.253,
-  "rg_kelembapan": 0.149,
-  "d_suhu": 0.084,
-  "d_kelembapan": 0.056,
-  "sd_suhu": 0.052
+  "kelembapan": 0.427,
+  "sd_kelembapan": 0.214,
+  "rg_kelembapan": 0.152,
+  "d_suhu": 0.09,
+  "sd_suhu": 0.062,
+  "d_kelembapan": 0.055
  }
 }
